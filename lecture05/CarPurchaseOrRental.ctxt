@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=CarPurchaseOrRental
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ showCarPrices()
+comment3.params=scanner
+comment3.target=void\ showRentalOptions(java.util.Scanner)
+comment4.params=type
+comment4.target=void\ showCarsForSelectedType(int)
+comment5.params=scanner
+comment5.target=int\ getIntInput(java.util.Scanner)
+numComments=6

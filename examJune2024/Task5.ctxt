@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Task5
+comment1.params=input
+comment1.target=void\ analyzeString(java.lang.String)
+comment1.text=\n\ Analyzes\ the\ given\ input\ string\ and\ prints\:\n\ 1)\ Number\ of\ uppercase\ letters\n\ 2)\ Number\ of\ lowercase\ letters\n\ 3)\ String\ length\n\ 4)\ Number\ of\ spaces\n\n\ @param\ input\ The\ string\ to\ analyze.\n
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+comment2.text=\n\ Main\ method\ to\ test\ the\ analyzeString\ method.\n
+numComments=3

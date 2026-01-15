@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Professors
+comment1.params=number\ firstName\ lastName\ age\ courseCode\ isActive
+comment1.target=Professors(int,\ java.lang.String,\ java.lang.String,\ int,\ java.lang.String,\ boolean)
+comment2.params=
+comment2.target=java.lang.String\ getCourse()
+comment3.params=
+comment3.target=boolean\ isActive()
+comment4.params=
+comment4.target=void\ print()
+numComments=5

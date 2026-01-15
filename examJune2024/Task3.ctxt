@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Task3
+comment0.text=\n\ Task\ 3.\ (15\ points)\n\n\ Write\ a\ method\ that\ takes\ an\ integer\ number\ n\ as\ an\ argument.\n\ If\ n\ is\ positive,\ the\ program\ should\ use\ a\ do-while\ loop\ to\n\ write\ a\ countdown\ from\ n\ to\ n-5.\n\n\ If\ n\ is\ negative,\ the\ program\ should\ print\ the\ absolute\ value\ of\ n.\n\n\ E.g.\ 1\:\ for\ n\ \=\ 6,\ the\ program\ should\ write\:\ 6,5,4,3,2,1\n\ E.g.\ 2\:\ for\ n\ \=\ -7,\ the\ program\ should\ write\:\ 7\n
+comment1.params=n
+comment1.target=void\ countdownOrAbsolute(int)
+comment1.text=\n\ Prints\ a\ countdown\ (using\ a\ do-while\ loop)\ if\ the\ number\ is\ positive,\n\ or\ prints\ the\ absolute\ value\ if\ the\ number\ is\ negative.\n\n\ @param\ n\ integer\ number\ provided\ as\ input.\n
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+comment2.text=\n\ Main\ method\ to\ test\ the\ countdownOrAbsolute\ method.\n
+numComments=3

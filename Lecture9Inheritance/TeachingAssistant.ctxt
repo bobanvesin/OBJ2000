@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=TeachingAssistant
+comment1.params=name\ id\ labHours
+comment1.target=TeachingAssistant(java.lang.String,\ int,\ int)
+comment2.params=
+comment2.target=void\ performDuties()
+numComments=3

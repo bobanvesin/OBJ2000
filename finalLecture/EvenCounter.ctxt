@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=EvenCounter
+comment0.text=\n\ Task\:\ Count\ Even\ Numbers\ in\ an\ Array\n\n\ Write\ a\ method\ that\ takes\ an\ array\ of\ integers\ and\ returns\n\ the\ number\ of\ even\ elements\ in\ the\ array.\n\n\ Method\ signature\:\n\ public\ static\ int\ countEvenNumbers(int[]\ array)\n\n\ Example\:\ {2,\ 7,\ 8,\ 9,\ 10}\ \u2192\ 3\n
+comment1.params=array
+comment1.target=int\ countEvenNumbers(int[])
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3

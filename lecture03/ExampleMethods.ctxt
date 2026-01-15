@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ExampleMethods
+comment1.params=
+comment1.target=void\ printMessage()
+comment2.params=a\ b
+comment2.target=void\ printSum(int,\ int)
+comment3.params=a\ b
+comment3.target=int\ multiply(int,\ int)
+comment4.params=str1\ str2
+comment4.target=java.lang.String\ concatenateStrings(java.lang.String,\ java.lang.String)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

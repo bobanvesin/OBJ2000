@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Customer
+comment1.params=id\ bal
+comment1.target=Customer(int,\ double)
+comment2.params=
+comment2.target=void\ display()
+comment3.params=
+comment3.target=double\ getBalanceOwed()
+comment4.params=balance
+comment4.target=void\ setBalanceOwed(double)
+comment5.params=i
+comment5.target=void\ display(int)
+numComments=6

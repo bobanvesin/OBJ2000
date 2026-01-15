@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=SubstringChecker
+comment0.text=\n\ Task\:\n\ Write\ a\ method\ that\ takes\ two\ strings\ as\ input\:\n\ 1.\ A\ full\ text\ string\n\ 2.\ A\ keyword\ to\ search\ for\n\n\ The\ method\ should\ check\ if\ the\ keyword\ is\ a\ substring\ of\ the\ full\ text.\n\ It\ should\ return\:\n\ -\ "Match\ found\!"\ if\ the\ keyword\ is\ found\n\ -\ "No\ match."\ if\ the\ keyword\ is\ not\ found\n\n\ Method\ signature\:\n\ public\ static\ String\ checkSubstring(String\ text,\ String\ keyword)\n\n\ Example\:\n\ checkSubstring("Java\ programming\ is\ fun",\ "programming")\ \u2192\ "Match\ found\!"\n\ checkSubstring("Hello\ world",\ "test")\ \u2192\ "No\ match."\n
+comment1.params=text\ keyword
+comment1.target=java.lang.String\ checkSubstring(java.lang.String,\ java.lang.String)
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3

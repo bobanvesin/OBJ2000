@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Course
+comment1.params=courseName\ courseCode\ credits
+comment1.target=Course(java.lang.String,\ java.lang.String,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getCourseName()
+comment3.params=courseName
+comment3.target=void\ setCourseName(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String\ getCourseCode()
+comment5.params=courseCode
+comment5.target=void\ setCourseCode(java.lang.String)
+comment6.params=
+comment6.target=int\ getCredits()
+comment7.params=credits
+comment7.target=void\ setCredits(int)
+comment8.params=
+comment8.target=void\ printCourseInfo()
+numComments=9

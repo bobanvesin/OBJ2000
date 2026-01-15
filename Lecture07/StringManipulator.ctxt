@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=StringManipulator
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=sentence
+comment2.target=java.lang.String\ reverseWords(java.lang.String)
+comment2.text=\n\ Reverses\ the\ order\ of\ words\ in\ a\ sentence.\n\n\ @param\ sentence\ The\ sentence\ to\ reverse\ the\ words\ of.\n\ @return\ A\ string\ with\ the\ words\ in\ reversed\ order.\n
+numComments=3

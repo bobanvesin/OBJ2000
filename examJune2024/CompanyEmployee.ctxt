@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=CompanyEmployee
+comment0.text=\n\ Task\ 6.\ (35\ points)\n\n\ The\ task\ is\ to\ create\ a\ Java\ program\ that\ supports\ the\ classification\ of\ employees\n\ in\ an\ entertaining\ company.\ It\ must\ demonstrate\ use\ of\:\n\ -\ Inheritance\ (Actors\ and\ Directors\ extending\ CompanyEmployee)\n\ -\ Encapsulation\ (private\ fields,\ getters/setters)\n\ -\ Polymorphism\ (overriding\ methods,\ multiple\ print\ methods\ in\ Directors)\n\n\ ------------------------------------------------------------\n\ Task\ Breakdown\:\n\n\ Task\ 6.1\:\ Create\ a\ Class\ Named\ CompanyEmployee\ (4\ points)\n\ \ \ -\ Contains\ data\ fields\:\ employee\ ID,\ first\ name,\ last\ name,\ and\ age.\n\ \ \ -\ Getter\ and\ setter\ methods\ for\ these\ fields.\n\n\ Task\ 6.2\:\ Constructors\ for\ CompanyEmployee\ (3\ points)\n\ \ \ -\ One\ constructor\ with\ arguments\ (ID,\ firstName,\ lastName).\n\ \ \ -\ Another\ constructor\ with\ arguments\ (ID,\ firstName,\ lastName,\ age).\n\n\ Task\ 6.3\:\ Print\ Method\ for\ CompanyEmployee\ (3\ points)\n\ \ \ -\ A\ method\ 'print'\ that\ outputs\ information\ about\ the\ employee\n\ \ \ \ \ (at\ least\ first\ name,\ last\ name,\ and\ age).\n\n\ Task\ 6.4\:\ Create\ Two\ Subclasses\:\ Actors\ and\ Directors\ (4\ points)\n\ \ \ -\ Classes\ named\ Actors\ and\ Directors\ that\ extend\ CompanyEmployee.\n\n\ Task\ 6.5\:\ Additional\ Fields\ in\ the\ Actors\ Subclass\ (1\ point)\n\ \ \ -\ A\ field\ for\ the\ main\ genre\ the\ actor\ typically\ performs\ in.\n\ \ \ -\ A\ field\ for\ whether\ the\ actor\ is\ currently\ available\ for\ new\ roles.\n\n\ Task\ 6.6\:\ Constructor\ for\ Actors\ (3\ points)\n\ \ \ -\ An\ additional\ constructor\ that\ sets\ the\ two\ new\ fields\n\ \ \ \ \ plus\ the\ inherited\ fields\ via\ the\ superclass\ constructor.\n\n\ Task\ 6.7\:\ Methods\ in\ Actors\ (3\ points)\n\ \ \ -\ getGenre()\ returns\ the\ actor\u2019s\ genre.\n\ \ \ -\ isAvailable()\ returns\ the\ actor\u2019s\ availability\ for\ new\ roles.\n\n\ Task\ 6.8\:\ Override\ Print\ Method\ in\ Actors\ (3\ points)\n\ \ \ -\ Override\ the\ superclass\ print\ method\ to\ include\ the\ actor\u2019s\ genre\n\ \ \ \ \ and\ availability\ in\ the\ printed\ output.\n\n\ Task\ 6.9\:\ Additional\ Field\ in\ the\ Directors\ Subclass\ (2\ points)\n\ \ \ -\ A\ String\ field\ to\ store\ the\ name\ of\ the\ last\ movie\ directed.\n\n\ Task\ 6.10\:\ Polymorphic\ Print\ Methods\ in\ Directors\ (4\ points)\n\ \ \ -\ One\ method\ (overrides\ print)\ prints\ only\ first\ name\ and\ last\ name.\n\ \ \ -\ Another\ method\ (e.g.,\ printFullInfo)\ prints\ all\ available\ info,\n\ \ \ \ \ including\ the\ last\ movie\ directed.\n\n\ Task\ 6.11\:\ Test\ Class\ with\ Main\ Method\ (5\ points)\n\ \ \ -\ Create\ instances\ of\ one\ Actor\ and\ one\ Director\ and\ print\ details\n\ \ \ \ \ from\ both,\ demonstrating\ the\ OOP\ concepts.\n\n
+comment1.params=employeeId\ firstName\ lastName
+comment1.target=CompanyEmployee(int,\ java.lang.String,\ java.lang.String)
+comment10.params=age
+comment10.target=void\ setAge(int)
+comment11.params=
+comment11.target=void\ print()
+comment2.params=employeeId\ firstName\ lastName\ age
+comment2.target=CompanyEmployee(int,\ java.lang.String,\ java.lang.String,\ int)
+comment3.params=
+comment3.target=int\ getEmployeeId()
+comment4.params=employeeId
+comment4.target=void\ setEmployeeId(int)
+comment5.params=
+comment5.target=java.lang.String\ getFirstName()
+comment6.params=firstName
+comment6.target=void\ setFirstName(java.lang.String)
+comment7.params=
+comment7.target=java.lang.String\ getLastName()
+comment8.params=lastName
+comment8.target=void\ setLastName(java.lang.String)
+comment9.params=
+comment9.target=int\ getAge()
+numComments=12
